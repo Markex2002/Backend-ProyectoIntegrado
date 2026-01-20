@@ -1,0 +1,46 @@
+Cuando llegue el momento preguntar por páginación
+
+Usar las erramientas de localizacion para cambiar el Idioma de ciertos textos
+
+Hacer Cookies, Terminos y Condiciones, Politica de privacidad,
+un popup que pregunte, y que se guarde en LocalStorage la respuesta
+
+Crear la validacion de creación de cuenta
+
+Encriptar las contraseñas
+
+Modificar artista para que se pueda eliminar sin problemas
+
+
+
+
+
+-------------PUNTOS A DESTACAR PARA LA DOCUMENTACIÓN-------------
+
+FRONTEND
+---------
+
+Se ha usado Routes para poder navegar por la Página.
+
+Uso de LocalStorage para no perder los datos del artista que estamos visitando en caso de refrescar.
+
+
+
+
+BACKEND
+
+
+
+
+
+FUNCIONES O PAGINAS COMPLETADAS
+=================================
+
+HOME
+----LOGIN----
+REGISTER
+ARTISTAS
+ARTISTA
+OFERTAS
+OFERTA
+
